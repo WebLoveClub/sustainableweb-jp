@@ -1,3 +1,5 @@
 files:
-  - source: /wsg-translation/en.json
-    translation: /wsg-translation/%locale%.json
+  - source: /wsg-translation/guidelines/en.json
+    translation: /wsg-translation/guidelines/%locale%.json
+  - source: /wsg-translation/introduction/en.json
+    translation: /wsg-translation/introduction/%locale%.json
