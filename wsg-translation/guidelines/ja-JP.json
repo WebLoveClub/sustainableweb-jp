@@ -3,14 +3,14 @@
 	"edition": "Group Note Draft",
 	"category": [
 		{
-			"name": "Introduction"
+			"name": "イントロダクション"
 		},
 		{
-			"name": "User Experience Design",
-			"shortName": "UX Design",
+			"name": "ユーザ体験設計",
+			"shortName": "UX 設計",
 			"guidelines": [
 				{
-					"guideline": "Identify, assess, disclose, review, and mitigate sustainability impacts",
+					"guideline": "サステナビリティへの影響を特定し、評価し、開示し、見直し、軽減する",
 					"subheading": "Assess and report the planet, people, and prosperity impacts of digital projects, and plan measurable reductions to the real-world effects of their activity.",
 					"criteria": [
 						{
@@ -24,7 +24,7 @@
 					]
 				},
 				{
-					"guideline": "Understand user requirements or constraints",
+					"guideline": "利用者の要件又は制約を理解する",
 					"subheading": "Identify and involve users and affected communities, and research their needs.",
 					"criteria": [
 						{
@@ -34,7 +34,7 @@
 					]
 				},
 				{
-					"guideline": "Integrate sustainability into every stage of the ideation process",
+					"guideline": "アイデア創出プロセスのあらゆる段階にサステナビリティを組み込む",
 					"subheading": "Design and review sustainable branding and experiences, involve users throughout the process, and reduce unnecessary development and environmental impact through early testing and environmentally aware design.",
 					"criteria": [
 						{
@@ -56,7 +56,7 @@
 					]
 				},
 				{
-					"guideline": "Design efficient and streamlined user journeys",
+					"guideline": "効率的で無駄のないユーザジャーニーを設計する",
 					"subheading": "Design clear, efficient journeys that help users complete tasks and find content with minimal effort.",
 					"criteria": [
 						{
@@ -74,7 +74,7 @@
 					]
 				},
 				{
-					"guideline": "Design to assist and not to distract",
+					"guideline": "注意をそらさず、支援するように設計する",
 					"subheading": "Give users control over notifications and focus, prioritize task-relevant content, and avoid designs that distract or unnecessarily extend engagement.",
 					"criteria": [
 						{
@@ -92,7 +92,7 @@
 					]
 				},
 				{
-					"guideline": "Avoid being manipulative or deceptive",
+					"guideline": "操作的又は欺瞞的になることを避ける",
 					"subheading": "Avoid deceptive patterns, clearly label ads, respect consent for tracking, and ensure search, sharing, and discoverability practices prioritize user needs over optimization or manipulation.",
 					"criteria": [
 						{
@@ -114,7 +114,7 @@
 					]
 				},
 				{
-					"guideline": "Make deliverables understandable and reusable",
+					"guideline": "成果物を理解しやすく、再利用可能なものにする",
 					"subheading": "Create discoverable, maintainable, and reusable documentation and code resources that support long-term understanding, reuse, and sustainability.",
 					"criteria": [
 						{
@@ -132,7 +132,7 @@
 					]
 				},
 				{
-					"guideline": "Use a design system for interface consistency",
+					"guideline": "インタフェースの一貫性を保つためにデザインシステムを使用する",
 					"subheading": "Use design systems and established patterns to ensure consistent, efficient, and sustainable interfaces through reusable components and clear maintenance practices.",
 					"criteria": [
 						{
@@ -142,7 +142,7 @@
 					]
 				},
 				{
-					"guideline": "Optimize media to reduce resource use",
+					"guideline": "リソース使用量を削減するためにメディアを最適化する",
 					"subheading": "Include media only when it supports user needs. Manage, optimize, and load media efficiently. Ensure users have control over playback and data use.",
 					"criteria": [
 						{
@@ -168,7 +168,7 @@
 					]
 				},
 				{
-					"guideline": "Ensure animation is proportionate and easy to control",
+					"guideline": "アニメーションが適度で、制御しやすいようにする",
 					"subheading": "Use animation sparingly and efficiently, only when it supports understanding, while limiting performance impact and giving users control over motion.",
 					"criteria": [
 						{
@@ -190,7 +190,7 @@
 					]
 				},
 				{
-					"guideline": "Use optimized web typography",
+					"guideline": "最適化されたウェブタイポグラフィを使用する",
 					"subheading": "Use font strategies that minimize downloads and complexity while supporting required languages and dynamic content.",
 					"criteria": [
 						{
@@ -208,7 +208,7 @@
 					]
 				},
 				{
-					"guideline": "Avoid unwanted notifications",
+					"guideline": "望まれない通知を避ける",
 					"subheading": "Send only user-requested notifications and provide clear, accessible controls for managing preferences, opt-in, and account and contact settings.",
 					"criteria": [
 						{
@@ -222,7 +222,7 @@
 					]
 				},
 				{
-					"guideline": "Reduce the impact of downloadable and physical documents",
+					"guideline": "ダウンロード可能な文書及び物理的な文書による影響を低減する",
 					"subheading": "Reduce paper use through digital-first workflows, optimize and reuse accessible downloadable documents, and provide clear, user-controlled document previews and formats.",
 					"criteria": [
 						{
@@ -244,7 +244,7 @@
 					]
 				},
 				{
-					"guideline": "Involve users early in the project",
+					"guideline": "プロジェクトの早い段階から利用者を関与させる",
 					"subheading": "Define and validate prototypes and interface components through user testing to ensure they work effectively in real-world use cases and across diverse user needs.",
 					"criteria": [
 						{
@@ -254,7 +254,7 @@
 					]
 				},
 				{
-					"guideline": "Audit and test for bugs or issues requiring resolution",
+					"guideline": "解決が必要なバグ又は問題がないか監査し、テストする",
 					"subheading": "Regularly audit for issues or problems, running tests at regular intervals in both simulated and real-world scenarios to ensure stability of the project.",
 					"criteria": [
 						{
@@ -272,7 +272,7 @@
 					]
 				},
 				{
-					"guideline": "Validate usability through testing and real-world usage",
+					"guideline": "テスト及び実際の利用を通じてユーザビリティを検証する",
 					"subheading": "Monitor user feedback and real usage to evaluate feature effectiveness, and use usability testing and user research to guide ongoing improvements.",
 					"criteria": [
 						{
@@ -286,7 +286,7 @@
 					]
 				},
 				{
-					"guideline": "Provide cross-platform compatibility support",
+					"guideline": "クロスプラットフォームの互換性をサポートする",
 					"subheading": "Document compatibility, avoid unnecessary obsolescence, and test across devices, systems, and network conditions.",
 					"criteria": [
 						{
@@ -306,11 +306,11 @@
 			]
 		},
 		{
-			"name": "Web Development",
-			"shortName": "Web Development",
+			"name": "ウェブ開発",
+			"shortName": "ウェブ開発",
 			"guidelines": [
 				{
-					"guideline": "Set goals based on performance and energy impact",
+					"guideline": "パフォーマンス及びエネルギーへの影響に基づいて目標を設定する",
 					"subheading": "Define performance and environmental targets, and design content with awareness of the relative energy and processing cost.",
 					"criteria": [
 						{
@@ -324,7 +324,7 @@
 					]
 				},
 				{
-					"guideline": "Minify and remove unused code",
+					"guideline": "コードをミニファイし、未使用のコードを削除する",
 					"subheading": "Minify code and data, and remove unused characters to reduce file size and improve loading efficiency and maintainability.",
 					"criteria": [
 						{
@@ -338,7 +338,7 @@
 					]
 				},
 				{
-					"guideline": "Modularize bandwidth-heavy components",
+					"guideline": "帯域幅を多く使うコンポーネントをモジュール化する",
 					"subheading": "Split large components into smaller, on-demand modules to improve loading efficiency while balancing maintainability and caching performance.",
 					"criteria": [
 						{
@@ -348,7 +348,7 @@
 					]
 				},
 				{
-					"guideline": "Avoid redundancy and duplication in code",
+					"guideline": "コードの冗長性及び重複を避ける",
 					"subheading": "Reduce code duplication through refactoring and reuse, ensure maintainability, and favor evolving existing solutions over rebuilding them.",
 					"criteria": [
 						{
@@ -366,7 +366,7 @@
 					]
 				},
 				{
-					"guideline": "Address unsustainable practices in your supply chain as if they were your own",
+					"guideline": "サードパーティをファーストパーティと同じように扱う",
 					"subheading": "Minimize and carefully manage third-party services by using lightweight, user-controlled integrations that are loaded only when needed.",
 					"criteria": [
 						{
@@ -388,7 +388,7 @@
 					]
 				},
 				{
-					"guideline": "Ensure code follows good semantic practices",
+					"guideline": "コードがセマンティクスに関する適切なプラクティスに従うようにする",
 					"subheading": "Use standards-compliant HTML and web platform features, and avoid unnecessary complexity or non-standard code.",
 					"criteria": [
 						{
@@ -410,7 +410,7 @@
 					]
 				},
 				{
-					"guideline": "Defer the loading of non-critical resources",
+					"guideline": "クリティカルでないリソースの読み込みを遅延させる",
 					"subheading": "Load non-essential assets asynchronously or with prioritization to improve rendering performance and avoid visual issues.",
 					"criteria": [
 						{
@@ -424,7 +424,7 @@
 					]
 				},
 				{
-					"guideline": "Structure metadata for machine readability",
+					"guideline": "機械可読性のためにメタデータを構造化する",
 					"subheading": "Include essential document metadata and structured data to improve usability, accessibility, and machine readability.",
 					"criteria": [
 						{
@@ -442,7 +442,7 @@
 					]
 				},
 				{
-					"guideline": "Use media queries that support sustainability goals",
+					"guideline": "サステナビリティ目標の達成に役立つメディアクエリを使用する",
 					"subheading": "Support user preferences via media queries for color, motion, contrast, data use, and related settings to improve accessibility and efficiency.",
 					"criteria": [
 						{
@@ -452,7 +452,7 @@
 					]
 				},
 				{
-					"guideline": "Ensure layouts work for different devices and requirements",
+					"guideline": "レイアウトが様々なデバイス及び要件に対応するようにする",
 					"subheading": "Use responsive, progressively enhanced, and carbon-aware design to ensure accessible, adaptable functionality across devices and interaction methods while managing resource use.",
 					"criteria": [
 						{
@@ -474,7 +474,7 @@
 					]
 				},
 				{
-					"guideline": "Use sustainable JavaScript and APIs",
+					"guideline": "サステナブルな JavaScript 及び API を使用する",
 					"subheading": "Write efficient JavaScript and use APIs that minimize processing, data use, and energy consumption.",
 					"criteria": [
 						{
@@ -492,7 +492,7 @@
 					]
 				},
 				{
-					"guideline": "Use dependencies sparingly and maintain them",
+					"guideline": "依存関係を控えめに使用し、保守する",
 					"subheading": "Regularly review dependencies, remove unused or unnecessary libraries and frameworks, and keep required packages up to date. Opt for minimal, secure, and modular solutions.",
 					"criteria": [
 						{
@@ -510,7 +510,7 @@
 					]
 				},
 				{
-					"guideline": "Include expected and beneficial files",
+					"guideline": "想定されるファイル及び有益なファイルを含める",
 					"subheading": "Include standard website metadata and configuration files to support discoverability, transparency, and operational best practices.",
 					"criteria": [
 						{
@@ -524,7 +524,7 @@
 					]
 				},
 				{
-					"guideline": "Use the most efficient solution for your service",
+					"guideline": "サービスにとって最も効率的な解決策を使用する",
 					"subheading": "Choose lightweight, efficient implementation approaches that balance effort, performance, and environmental impact while favoring simple, native, and static solutions.",
 					"criteria": [
 						{
@@ -550,7 +550,7 @@
 					]
 				},
 				{
-					"guideline": "Use the latest stable language version",
+					"guideline": "言語の最新の安定バージョンを使用する",
 					"subheading": "Use up-to-date technologies and select the most suitable programming language for each task to ensure efficiency and maintainability.",
 					"criteria": [
 						{
@@ -564,7 +564,7 @@
 					]
 				},
 				{
-					"guideline": "Reduce the number and complexity of database queries",
+					"guideline": "データベースクエリの数及び複雑さを低減する",
 					"subheading": "Optimize database use by minimizing and scoping queries, reducing repeated requests, and applying data governance practices.",
 					"criteria": [
 						{
@@ -588,11 +588,11 @@
 			]
 		},
 		{
-			"name": "Hosting, Infrastructure, and Systems",
-			"shortName": "Hosting and Infrastructure",
+			"name": "ホスティング、インフラストラクチャ、及びシステム",
+			"shortName": "ホスティング及びインフラストラクチャ",
 			"guidelines": [
 				{
-					"guideline": "Use sustainable hosting",
+					"guideline": "サステナブルなホスティングを使用する",
 					"subheading": "Select and manage infrastructure using sustainability metrics, prioritizing low-carbon energy use and low-impact hosting and domain choices in selection, and extending hardware lifespan and minimising emissions in management.",
 					"criteria": [
 						{
@@ -622,7 +622,7 @@
 					]
 				},
 				{
-					"guideline": "Optimize caching and support offline access",
+					"guideline": "キャッシュを最適化し、オフラインアクセスをサポートする",
 					"subheading": "Use caching and offline capabilities to reduce network load, improve resilience, and balance performance with sustainability.",
 					"criteria": [
 						{
@@ -640,7 +640,7 @@
 					]
 				},
 				{
-					"guideline": "Reduce data transfer with compression",
+					"guideline": "圧縮によってデータ転送量を削減する",
 					"subheading": "Compress server responses and media files to reduce bandwidth, storage use, and delivery overhead while balancing processing costs.",
 					"criteria": [
 						{
@@ -654,7 +654,7 @@
 					]
 				},
 				{
-					"guideline": "Setup necessary error pages and redirection links",
+					"guideline": "必要なエラーページ及びリダイレクトを用意する",
 					"subheading": "Provide clear error handling and ensure broken links are either fixed or redirected to destinations to prevent navigation issues.",
 					"criteria": [
 						{
@@ -668,7 +668,7 @@
 					]
 				},
 				{
-					"guideline": "Avoid maintaining unnecessary virtualized environments or containers",
+					"guideline": "不要な仮想化環境又はコンテナの維持を避ける",
 					"subheading": "Remove unnecessary virtualized environments to improve efficiency and maintainability.",
 					"criteria": [
 						{
@@ -678,7 +678,7 @@
 					]
 				},
 				{
-					"guideline": "Use automation wisely",
+					"guideline": "自動化を賢明に使用する",
 					"subheading": "Automate and scale tasks and infrastructure efficiently, run processes only when needed, and control unwanted traffic.",
 					"criteria": [
 						{
@@ -700,7 +700,7 @@
 					]
 				},
 				{
-					"guideline": "Define the frequency of data refreshes",
+					"guideline": "データの更新頻度を定める",
 					"subheading": "Decide when to refresh data based on a balance of user and sustainability requirements.",
 					"criteria": [
 						{
@@ -710,7 +710,7 @@
 					]
 				},
 				{
-					"guideline": "Back up critical data at routine intervals",
+					"guideline": "重要なデータを定期的にバックアップする",
 					"subheading": "Back up data at regular intervals to ensure that there are failsafes that can be relied upon should an issue occur.",
 					"criteria": [
 						{
@@ -720,7 +720,7 @@
 					]
 				},
 				{
-					"guideline": "Assess the impact and requirements of data processing",
+					"guideline": "データ処理の影響及び要件を評価する",
 					"subheading": "Use carbon-aware scheduling, efficient and secure protocols, and simple system designs to reduce unnecessary processing while balancing performance, security, and constraints.",
 					"criteria": [
 						{
@@ -746,7 +746,7 @@
 					]
 				},
 				{
-					"guideline": "Use Content Delivery Networks (CDNs) when beneficial",
+					"guideline": "有益な場合はコンテンツデリバリネットワーク (CDN) を使用する",
 					"subheading": "Use CDNs and data location strategically for static content and processing only when they improve efficiency and sustainability, while avoiding unnecessary distribution and transfers.",
 					"criteria": [
 						{
@@ -764,7 +764,7 @@
 					]
 				},
 				{
-					"guideline": "Ensure infrastructure fits project requirements",
+					"guideline": "インフラストラクチャがプロジェクトの要件に見合うようにする",
 					"subheading": "Use demand-matched, autoscaling infrastructure to meet demand efficiently without overprovisioning.",
 					"criteria": [
 						{
@@ -774,7 +774,7 @@
 					]
 				},
 				{
-					"guideline": "Store data according to the needs of users",
+					"guideline": "利用者のニーズに応じてデータを保存する",
 					"subheading": "Regularly manage and reduce stored data (including content, logs, media, and downloads) using retention, compression, and lifecycle policies, while maintaining efficient access to long-term assets.",
 					"criteria": [
 						{
@@ -802,11 +802,11 @@
 			]
 		},
 		{
-			"name": "Business Strategy and Product Management",
-			"shortName": "Business and Product",
+			"name": "事業戦略及びプロダクトマネジメント",
+			"shortName": "事業及びプロダクト",
 			"guidelines": [
 				{
-					"guideline": "Implement practices around ethics, sustainability, and responsible data use",
+					"guideline": "倫理的でサステナブルな製品戦略を策定する",
 					"subheading": "Publish, maintain, and implement sustainable and ethical organizational practices.",
 					"criteria": [
 						{
@@ -828,7 +828,7 @@
 					]
 				},
 				{
-					"guideline": "Assign a sustainability advocate",
+					"guideline": "サステナビリティ推進担当者を任命する",
 					"subheading": "Appoint a sustainability advocate who is provided with what they require to speak about and for issues relating to sustainability.",
 					"criteria": [
 						{
@@ -838,7 +838,7 @@
 					]
 				},
 				{
-					"guideline": "Inform, raise awareness, and train for sustainability",
+					"guideline": "サステナビリティについて情報提供し、意識を高め、研修を行う",
 					"subheading": "Provide ongoing training, onboarding, and guidance on sustainability practices, and support participation in sustainability initiatives through clear materials, knowledge sharing, and organizational encouragement.",
 					"criteria": [
 						{
@@ -864,7 +864,7 @@
 					]
 				},
 				{
-					"guideline": "Communicate the environmental impact of user choices",
+					"guideline": "利用者の選択による環境への影響を伝える",
 					"subheading": "Empower users, allowing them to make decisions when their choices can influence the environmental impact they have.",
 					"criteria": [
 						{
@@ -874,7 +874,7 @@
 					]
 				},
 				{
-					"guideline": "Calculate the environmental impact",
+					"guideline": "環境への影響を算定する",
 					"subheading": "Assess and compare full life cycle environmental impacts, including those of third-party services, to inform sustainable design decisions.",
 					"criteria": [
 						{
@@ -892,7 +892,7 @@
 					]
 				},
 				{
-					"guideline": "Define clear organizational sustainability goals and metrics",
+					"guideline": "組織として明確なサステナビリティ目標及び指標を定める",
 					"subheading": "Define measurable sustainability goals and metrics, and communicate progress over time.",
 					"criteria": [
 						{
@@ -902,7 +902,7 @@
 					]
 				},
 				{
-					"guideline": "Validate web sustainability efforts through external verification",
+					"guideline": "外部検証を通じてウェブサステナビリティへの取り組みの妥当性を確認する",
 					"subheading": "Use independent verification to support and improve sustainability claims.",
 					"criteria": [
 						{
@@ -916,7 +916,7 @@
 					]
 				},
 				{
-					"guideline": "Ensure transparent sustainability reporting",
+					"guideline": "義務的な開示及び報告に対応する",
 					"subheading": "Publish transparent, standards-aligned sustainability reports that track progress over time and clearly explain real impact reductions without misleading reporting.",
 					"criteria": [
 						{
@@ -938,7 +938,7 @@
 					]
 				},
 				{
-					"guideline": "Create one or more impact business models",
+					"guideline": "一つ以上のインパクトビジネスモデルを構築する",
 					"subheading": "Describe how revenue generation supports environmental and social outcomes.",
 					"criteria": [
 						{
@@ -948,7 +948,7 @@
 					]
 				},
 				{
-					"guideline": "Follow a product management and maintenance strategy",
+					"guideline": "プロダクトマネジメント及び保守に関する戦略に従う",
 					"subheading": "Maintain clear documentation, resourcing, and measurement practices for long-term product support, including security, sustainability, and early detection of failure risks.",
 					"criteria": [
 						{
@@ -974,7 +974,7 @@
 					]
 				},
 				{
-					"guideline": "Implement continuous improvement procedures",
+					"guideline": "継続的改善の手順を実施する",
 					"subheading": "Maintain continuous improvement processes that balance feature changes, maintenance, and updates with user value and sustainability outcomes.",
 					"criteria": [
 						{
@@ -996,7 +996,7 @@
 					]
 				},
 				{
-					"guideline": "Document updates and evolutions",
+					"guideline": "更新及び変遷を文書化する",
 					"subheading": "Provide documentation to help users find their way whenever functionality changes.",
 					"criteria": [
 						{
@@ -1006,7 +1006,7 @@
 					]
 				},
 				{
-					"guideline": "Evaluate if a digital product or service is necessary",
+					"guideline": "デジタル製品又はサービスが必要かどうかを評価する",
 					"subheading": "Assess alignment with sustainability goals, validate product need, and reduce barriers to access, usability, and fairness.",
 					"criteria": [
 						{
@@ -1024,7 +1024,7 @@
 					]
 				},
 				{
-					"guideline": "Work with suppliers to improve sustainability",
+					"guideline": "サプライヤ向けの実践基準文書を提供する",
 					"subheading": "Select and work with suppliers based on sustainability principles, measure their impact, and transparently publish partnership outcomes.",
 					"criteria": [
 						{
@@ -1042,7 +1042,7 @@
 					]
 				},
 				{
-					"guideline": "Share economic benefits",
+					"guideline": "経済的利益を共有する",
 					"subheading": "Commit to fair pay, align workers and contractors with shared impact goals, and provide employee benefits within available resources.",
 					"criteria": [
 						{
@@ -1060,7 +1060,7 @@
 					]
 				},
 				{
-					"guideline": "Share decision-making power with affected parties",
+					"guideline": "影響を受ける当事者と意思決定権限を共有する",
 					"subheading": "Involve users and staff in decision-making, ensure human oversight, and provide transparency, and create challenge mechanisms for automated decisions.",
 					"criteria": [
 						{
@@ -1070,7 +1070,7 @@
 					]
 				},
 				{
-					"guideline": "Use Diversity, Equity, Justice, Inclusion (DEJI) practices",
+					"guideline": "多様性、公平性、正義、包摂性 (DEJI) の実践を取り入れる",
 					"subheading": "Publish and act on Diversity, Equity, Justice, Inclusion (DEJI) and accessibility commitments, support training and measurable progress, and ensure inclusive outcomes across products and operations.",
 					"criteria": [
 						{
@@ -1088,7 +1088,7 @@
 					]
 				},
 				{
-					"guideline": "Promote responsible data practices",
+					"guideline": "データに関する責任ある実践を推進する",
 					"subheading": "Respect user data rights and manage data lifecycle through minimized collection, user control, portability, deletion, and content archiving.",
 					"criteria": [
 						{
@@ -1106,7 +1106,7 @@
 					]
 				},
 				{
-					"guideline": "Establish responsible practices around AI and emerging or disruptive technologies",
+					"guideline": "AI、及び新興技術又は破壊的技術に関する責任ある実践を確立する",
 					"subheading": "Ensure responsible use of automated systems by only using ethically sourced and suitably sized data and models, managing environmental impacts, supporting workforce adaptation, respecting user agent controls, and using post-quantum encryption only where justified.",
 					"criteria": [
 						{
@@ -1132,7 +1132,7 @@
 					]
 				},
 				{
-					"guideline": "Adopt responsible financial practices",
+					"guideline": "財務に関する責任ある実践を取り入れる",
 					"subheading": "Adopt responsible financing practices by divesting from high-carbon assets and aligning budgeting and financial partnerships with long-term sustainability.",
 					"criteria": [
 						{
@@ -1146,7 +1146,7 @@
 					]
 				},
 				{
-					"guideline": "Adopt organizational philanthropy practices",
+					"guideline": "組織としてフィランソロピーの実践を取り入れる",
 					"subheading": "Align partnerships and corporate giving with the organization's purpose, and support skill-building voluntary and pro bono work through clear partnership and giving policies.",
 					"criteria": [
 						{
@@ -1160,7 +1160,7 @@
 					]
 				},
 				{
-					"guideline": "Plan for a digital product or service's care and end-of-life",
+					"guideline": "デジタル製品又はサービスの維持管理及び提供終了について計画する",
 					"subheading": "Document when a project is shut down and make users aware of what will happen to their data.",
 					"criteria": [
 						{
@@ -1170,7 +1170,7 @@
 					]
 				},
 				{
-					"guideline": "Repair, reuse, refurbish, recycle or reduce e-waste",
+					"guideline": "修理、再利用、再整備、リサイクル、又は電子廃棄物の削減を行う",
 					"subheading": "Prioritize repair, reuse, refurbishment, and responsible recycling of hardware and e-waste through certified services, including supporting users doing repairs.",
 					"criteria": [
 						{
@@ -1192,7 +1192,7 @@
 					]
 				},
 				{
-					"guideline": "Define performance, environmental, and human budgets",
+					"guideline": "パフォーマンス、環境、及び人的リソースの予算を定める",
 					"subheading": "Define and apply lifecycle sustainability and performance budgets, set evidence-based KPIs, and track measurable improvements over time.",
 					"criteria": [
 						{
@@ -1214,7 +1214,7 @@
 					]
 				},
 				{
-					"guideline": "Use and contribute to open source",
+					"guideline": "オープンソースを使用し、貢献する",
 					"subheading": "Define and maintain an open-source policy and actively contribute to open-source communities through code, time, and financial or in-kind support.",
 					"criteria": [
 						{
@@ -1228,7 +1228,7 @@
 					]
 				},
 				{
-					"guideline": "Create a business continuity and disaster recovery plan",
+					"guideline": "事業継続及び災害復旧の計画を作成する",
 					"subheading": "Maintain tested incident response plans and communicate transparently with users about service issues, risks, and recovery.",
 					"criteria": [
 						{
